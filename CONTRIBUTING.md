@@ -1,9 +1,9 @@
 # Contributing
 
-Thanks for helping grow Parlel. The most valuable contribution is **adding a new
+Thanks for helping grow Verifo. The most valuable contribution is **adding a new
 service emulator** — here's how, in about five minutes.
 
-> Using Parlel as an AI agent (or writing one)? See [AGENTS.md](./AGENTS.md) for
+> Using Verifo as an AI agent (or writing one)? See [AGENTS.md](./AGENTS.md) for
 > the agent workflow and [SKILL.md](./SKILL.md) for the full implementation guide.
 
 ## Add a service
@@ -44,7 +44,7 @@ Export a class named `<Something>Server` implementing the **emulator contract**:
 - `stop()` — returns a promise that resolves once closed.
 - `reset()` — clears **all** in-memory state back to empty. Idempotent, no I/O.
 
-`reset()` is required: it gives every test a clean slate and is what the Parlel
+`reset()` is required: it gives every test a clean slate and is what the Verifo
 control plane calls between test cases. Initialize all state inside `reset()` and
 call it from the constructor so the two never drift. The conformance test
 (`test/conformance.test.ts`) enforces this contract across the whole catalog.
